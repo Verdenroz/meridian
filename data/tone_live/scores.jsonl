@@ -52277,3 +52277,93 @@
 {"date": "2026-12-31", "fetched_at": "2026-12-31T23:47:16+00:00", "id": "f292881a4a4ebf2f9f7c5b44e5768122", "model": "ProsusAI/finbert", "source": "Fortune", "tone": -0.928461}
 {"date": "2026-12-31", "fetched_at": "2026-12-31T23:47:16+00:00", "id": "fd3aefa9990715f9cbbf27e9becb4ac8", "model": "ProsusAI/finbert", "source": "Bloomberg", "tone": 0.856525}
 {"date": "2026-12-31", "fetched_at": "2026-12-31T23:47:16+00:00", "id": "fdd3a0f0d41bbf85053f62847cee36e3", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": -0.015248}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T04:04:43+00:00", "id": "1a730490d75373c95f72e204cbd4ad4b", "model": "ProsusAI/finbert", "source": "Nikkei Asia", "tone": 0.9188}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T04:04:43+00:00", "id": "23ab061e7e2f2e432138f7d698899708", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.024481}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T04:04:43+00:00", "id": "2cc9d72ea1b8952f6dc1935ee48d62df", "model": "ProsusAI/finbert", "source": "Nikkei Asia", "tone": 0.203655}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T04:04:43+00:00", "id": "3f7baca2732ca450601b1914fc498693", "model": "ProsusAI/finbert", "source": "Financial Times", "tone": -0.019997}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T04:04:43+00:00", "id": "5405e6cde8d49bf46b0baa59a01196ea", "model": "ProsusAI/finbert", "source": "OilPrice.com", "tone": -0.89537}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T04:04:43+00:00", "id": "5c33e8ca4aa1f9b37d42f437a525db99", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": -0.263997}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T04:04:43+00:00", "id": "6f69e9252c3b1972a2dde78c4f5fde6c", "model": "ProsusAI/finbert", "source": "Nikkei Asia", "tone": 0.03559}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T04:04:43+00:00", "id": "8395f8747e124066a8828f90f778f43b", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.013893}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T04:04:43+00:00", "id": "8de75bdaeb372343a76ed5a7967e511a", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": -0.045421}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T04:04:43+00:00", "id": "918a9fbb5ae8b537839ee287cc545806", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": -0.793064}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T04:04:43+00:00", "id": "9945e2d8b34dfbec5326324f2fac6c0e", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.011656}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T04:04:43+00:00", "id": "9d3b356456b6f5adc1ac26fb3981ce49", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": -0.088891}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T04:04:43+00:00", "id": "9dc975b7b02d414b2b920e51eb8a10c0", "model": "ProsusAI/finbert", "source": "Bloomberg", "tone": -0.623441}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T04:04:43+00:00", "id": "9f3e8aa332e97b89ee0727aaebbdf619", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": -0.890179}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T04:04:43+00:00", "id": "ccd0c8ddd4786c7e28c1c4449880bcec", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.669815}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T04:04:43+00:00", "id": "d42b5054084e0ca33e5530a525da75f9", "model": "ProsusAI/finbert", "source": "Bloomberg", "tone": 0.791779}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T04:04:43+00:00", "id": "e2741a0e0ba9b2877742c8a9ac0984af", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.042868}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "00525005d12d637bf31de7520007de94", "model": "ProsusAI/finbert", "source": "Bloomberg", "tone": -0.280631}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "075dd82205e468efe7ebed9e3fca565e", "model": "ProsusAI/finbert", "source": "Financial Times Lex", "tone": 0.787572}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "089338ee83bc8e5c33953d398565d0f0", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.527957}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "1f9349404d19ca45a519c778e3ba67fc", "model": "ProsusAI/finbert", "source": "Financial Post", "tone": 0.076444}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "276dccd5ab9b5c4b7a10e6567c7e635a", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.926744}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "280f498df98b6a2231dfcff3bfa0c602", "model": "ProsusAI/finbert", "source": "Fortune", "tone": -0.034032}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "2beb4d5ff765bb10457b07d5308c1037", "model": "ProsusAI/finbert", "source": "Financial Post", "tone": 0.020481}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "3316db6ccba6f68110c2974d07215f5d", "model": "ProsusAI/finbert", "source": "Fortune", "tone": -0.960611}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "36065c3c4c1311f822a9e3ec313d9cb9", "model": "ProsusAI/finbert", "source": "Bloomberg", "tone": -0.032163}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "3e327e677d4e2a725c89ab92c8380af7", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.326539}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "467f4d848c7a67f3bd33483dbac66642", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": -0.852146}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "48472289d97b5c7fa5f24ba692bcdf49", "model": "ProsusAI/finbert", "source": "CNBC", "tone": 0.124677}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "56097cf29db428fc96dc973f99565e5f", "model": "ProsusAI/finbert", "source": "Financial Times", "tone": -0.019997}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "7a4e2f30955a1979a29cd14fc13f6a95", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.353667}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "7d51beb14ec3ae740290d216625658eb", "model": "ProsusAI/finbert", "source": "CNBC", "tone": -0.288794}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "944028924911b875414cfd29a5242579", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": -0.073743}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "9a1efa14a3d7aa0f72c032a5b254a719", "model": "ProsusAI/finbert", "source": "Fortune", "tone": 0.130966}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "9cdd10c26710aecebbff2a6c04dbff9b", "model": "ProsusAI/finbert", "source": "Financial Post", "tone": 0.049828}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "a68edea77bb441529716cae19d862e71", "model": "ProsusAI/finbert", "source": "Fortune", "tone": -0.129493}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "a81469a9f447c66a74d3037bd5323588", "model": "ProsusAI/finbert", "source": "Bloomberg", "tone": 0.834882}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "adbb15acb5359e7ee64da4fdcf3cb00e", "model": "ProsusAI/finbert", "source": "Fortune", "tone": 0.828293}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "af66666d4ec3b7e93059d545b25c6987", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": -0.962262}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "b64e0b993e1f04d9d1e2e4095872901b", "model": "ProsusAI/finbert", "source": "Financial Times Lex", "tone": 0.344513}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "b7659eafbb9e6a1eb56efb0eddd1a1f0", "model": "ProsusAI/finbert", "source": "Nikkei Asia", "tone": 0.744554}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "d1993d40da76e19a942bdba10dbe8178", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": -0.904647}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "d45c78c0cab4064a380bc2f09770bd5c", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.032905}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "d6ec6041b6724a4f8fcde88c6605458f", "model": "ProsusAI/finbert", "source": "Bloomberg", "tone": -0.795992}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "ddebfd405b7b456da195c688dcd6c861", "model": "ProsusAI/finbert", "source": "Nikkei Asia", "tone": 0.93008}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "e041ec4bb8afaa0ba343bc9d6c923af7", "model": "ProsusAI/finbert", "source": "Fortune", "tone": 0.156844}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T12:37:01+00:00", "id": "f13213c29629df157616a0bbb4f74e03", "model": "ProsusAI/finbert", "source": "Bloomberg", "tone": -0.152417}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "0fcf882bf3715b21abb815650f609a28", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.134781}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "1bfa872e179af47e5b6c5f166e8c8962", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": -0.021119}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "21e874189acc764589e89f5d8186595f", "model": "ProsusAI/finbert", "source": "CNBC", "tone": 2.1e-05}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "275cca09b04e7ab3295e7cdca36fd048", "model": "ProsusAI/finbert", "source": "Fortune", "tone": -0.348411}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "2bc99142b7f35ad04d0e7c79781d9cdf", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.040622}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "31a5fa9ac08b3b5ad7aebf1aa916e78b", "model": "ProsusAI/finbert", "source": "MarketWatch", "tone": -0.182447}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "31be8da32dfea839003f2c46325267ac", "model": "ProsusAI/finbert", "source": "Fortune", "tone": 0.098801}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "3b363de6180670436cbd014340ecb0cf", "model": "ProsusAI/finbert", "source": "Fortune", "tone": -0.082697}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "415c0a7ce22ce96638b7a5baa7f91460", "model": "ProsusAI/finbert", "source": "Fortune", "tone": -0.046284}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "415dda5dff082dcf8c2621d4648096cf", "model": "ProsusAI/finbert", "source": "Bloomberg", "tone": 0.929515}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "46cfa3b67c7d92e320178347addbc9e4", "model": "ProsusAI/finbert", "source": "Fortune", "tone": -0.004086}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "6cb0b520f935d6a9149cca80c3916448", "model": "ProsusAI/finbert", "source": "Nikkei Asia", "tone": 0.196137}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "7507c1d47ec5c1ae49fdf44efc02aaad", "model": "ProsusAI/finbert", "source": "Fortune", "tone": -0.828705}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "7568b499a65abdc977ab973bf472c089", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.001845}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "94d44fa1ca5deed7e58e65480ab9e62c", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.89607}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "967449293b5fe18dd8361237912fbdb4", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.852744}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "9e386dadb495c5089bdf3dab5581f244", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.424592}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "a91a7ac25d63cd34eb889c768cd6ad94", "model": "ProsusAI/finbert", "source": "Fortune", "tone": 0.792889}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "b33b80006ccfd95d93d96bfd9f2117d0", "model": "ProsusAI/finbert", "source": "MarketWatch", "tone": -0.052595}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "badc6470a2d35c7b1ba5ab4eb1aa4e39", "model": "ProsusAI/finbert", "source": "Fortune", "tone": 0.080396}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "bd0ccb2382cfcd4e1b4727f90162c3e1", "model": "ProsusAI/finbert", "source": "Bloomberg", "tone": 0.25747}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "bef47b9d5ae941fab3c7dad23b69a321", "model": "ProsusAI/finbert", "source": "OilPrice.com", "tone": 0.195293}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "c128af9b373d7747b5f47079224bd08b", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": -0.052811}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "cd5f6f2191e9463ace51650d0aa22159", "model": "ProsusAI/finbert", "source": "Nikkei Asia", "tone": 0.917979}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "dd4ca0cdb02f3edf0667d87e029b8675", "model": "ProsusAI/finbert", "source": "Bloomberg", "tone": -0.054966}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "deec89e169020095f61249df6b331dad", "model": "ProsusAI/finbert", "source": "Bloomberg", "tone": 0.426955}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "e629c1dd5192f51017eb18ceb36be30c", "model": "ProsusAI/finbert", "source": "MarketWatch", "tone": -0.113241}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "ea46435d051f4964450a37c4c3297151", "model": "ProsusAI/finbert", "source": "Fortune", "tone": 0.047109}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "f21018a9344f2bc274fcbefa2d8fa518", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": -0.955415}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "f57ce2b4eb21ea385a7f331e63d2e10e", "model": "ProsusAI/finbert", "source": "Fortune", "tone": 0.262731}
+{"date": "2027-01-01", "fetched_at": "2027-01-01T20:26:05+00:00", "id": "f8df4018790d4856cef969f676af25fc", "model": "ProsusAI/finbert", "source": "MarketWatch", "tone": 0.021701}
+{"date": "2027-01-02", "fetched_at": "2027-01-02T01:23:52+00:00", "id": "0a1c71abd41ba9fe8505478734c85feb", "model": "ProsusAI/finbert", "source": "Fortune", "tone": -0.425647}
+{"date": "2027-01-02", "fetched_at": "2027-01-02T01:23:52+00:00", "id": "0c6b7df316d8e738069025d9bad2763f", "model": "ProsusAI/finbert", "source": "OilPrice.com", "tone": 0.10724}
+{"date": "2027-01-02", "fetched_at": "2027-01-02T01:23:52+00:00", "id": "181af89358398b678143ecf5d349f91f", "model": "ProsusAI/finbert", "source": "CNBC", "tone": -0.661133}
+{"date": "2027-01-02", "fetched_at": "2027-01-02T01:23:52+00:00", "id": "3d61a6c9b7af610a1bb3e3c71a231a33", "model": "ProsusAI/finbert", "source": "OilPrice.com", "tone": -0.858424}
+{"date": "2027-01-02", "fetched_at": "2027-01-02T01:23:52+00:00", "id": "5120293a2c97f0480da39be05e87190d", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.036969}
+{"date": "2027-01-02", "fetched_at": "2027-01-02T01:23:52+00:00", "id": "57b073d1d18998466e26e7d374a61b12", "model": "ProsusAI/finbert", "source": "Fortune", "tone": -0.21532}
+{"date": "2027-01-02", "fetched_at": "2027-01-02T01:23:52+00:00", "id": "7173c39946d149f90781ffeb3495e0e1", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": -0.91775}
+{"date": "2027-01-02", "fetched_at": "2027-01-02T01:23:52+00:00", "id": "798e80d625e71f15105e198375af4650", "model": "ProsusAI/finbert", "source": "Fortune", "tone": -0.03795}
+{"date": "2027-01-02", "fetched_at": "2027-01-02T01:23:52+00:00", "id": "7a4c0e116d500713a2da2c20dd7f8e2a", "model": "ProsusAI/finbert", "source": "Bloomberg", "tone": -0.0176}
+{"date": "2027-01-02", "fetched_at": "2027-01-02T01:23:52+00:00", "id": "7d3cc4145565ede5e60a2d7f91aedd1e", "model": "ProsusAI/finbert", "source": "Investing.com", "tone": 0.39102}
+{"date": "2027-01-02", "fetched_at": "2027-01-02T01:23:52+00:00", "id": "b9bed569aad716a935cf5c9e2453d589", "model": "ProsusAI/finbert", "source": "MarketWatch", "tone": -0.889905}
+{"date": "2027-01-02", "fetched_at": "2027-01-02T01:23:52+00:00", "id": "d38e0435a34171487b5371334a83120c", "model": "ProsusAI/finbert", "source": "Fortune", "tone": 0.109548}
